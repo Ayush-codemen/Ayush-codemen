@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋 I'm Ayush Kumar Singh
 
-<!--
-**Ayush-codemen/Ayush-codemen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Passionate Developer | Cloud & System Design Enthusiast
 
-Here are some ideas to get you started:
+I enjoy building scalable applications, experimenting with cloud technologies, and solving real-world problems using code. I believe in creating technology that is useful, reliable, and impactful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+
+* 🎓 Computer Science Student
+* ☁️ Interested in **Cloud Computing & Distributed Systems**
+* 🔧 Love building **full-stack and problem-solving projects**
+* 📚 Currently exploring **system design, DevOps, and scalable architectures**
+
+## 🛠 Tech Stack
+
+**Languages:**
+HTML • CSS • JavaScript • JAVA
+
+**Database:**
+MongoDB • MySQL
+
+**Tools & Platforms:**
+Git • Docker • AWS • Render
+
+## 🚀 Featured Work
+
+* **Civic Problem Reporting Platform**
+  A system that helps citizens report and track civic issues in real time.
+
+* **ArtistHo Platform**
+  A digital platform designed to connect and support verified artists.
+
+* **Cloud Load Balancing Research**
+  Patent filed for an *Intelligent Load Balancing and Automated Failover System for Enhanced Cloud Application Resilience.*
+
+## 📈 Goals
+
+* Build scalable cloud-based applications
+* Contribute to open-source projects
+* Explore advanced distributed system architectures
+
+## 🌐 Connect With Me
+
+* GitHub: https://github.com/Ayush-codemen
+* LinkedIn: https://www.linkedin.com/in/ayush-kr-singh1/
+
+⭐ *“Building technology that solves real problems.”*
